@@ -57,3 +57,8 @@ For example, in the diagram below, the car has exactly one driver and has one or
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/cardinality.svg"><br>
 Figure 4: Cardinality</p>
 
+Where necessary, we can express the cardinality relationship in both directions. In the diagram below, we state that the car must have 4 tyres. We also state that a tyre can belong to either no cars or only one car.
+
+<p align="center">
+<img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/multi-cardinality.svg"><br>
+Figure 5: Cardinality for both relationships</p>

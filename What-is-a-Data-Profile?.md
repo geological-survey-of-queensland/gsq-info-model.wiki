@@ -42,17 +42,18 @@ We use arrows to define relationship between things. The four arrows are:
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-arrows.svg"><br>
 Figure 3: Diagram arrows</p>
 
-## Cardinality
+## What is cardinality
 We explain the relationship between one thing and another thing using with the following [cardinality](https://en.wikipedia.org/wiki/Cardinality_(data_modeling)) notation:  
-  Exactly one - [1]  
-  Zero or one - [0..1]  
-  Many - [0..*] or [*]  
-  One or more - [1..*]  
-  Exact Number - [e.g. 3..4] or [6]  
+```[1]``` - exactly one  
+```[0..1]``` - zero or one  
+```[0..*]``` - zero or many  
+```[*]``` - many  
+```[1..*]``` one or many  
+```[e.g. 3..4]``` or ```[6]``` - exact number
 
 For example, in the diagram below, the car has exactly one driver and has one or more seats.
 
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/cardinality.svg"><br>
-Figure 2: Cardinality</p>
+Figure 4: Cardinality</p>
 

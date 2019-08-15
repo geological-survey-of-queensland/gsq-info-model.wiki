@@ -15,7 +15,7 @@ The data profile has the following objectives:
 A class is a concept - an idea of how something is, or how something should be done.
 
 #### An example  
-A car is a concept, an idea conceived in the mind. Imagine an alien lands and asks you what is that shiny thing with four wheels you are driving? You would say "It is a car". When the alien points to a larger shiny thing with 16 wheels, you would say "It is a truck". The alien is confused because the two things seem so similar. 
+A car is a concept, an idea conceived in the mind. Imagine an alien lands and asks you "what is that shiny thing with four wheels you are driving"? You would say "It is a car". When the alien points to a larger shiny thing with 16 wheels, you would say "It is a truck". The alien is confused because the two things seem so similar. 
 
 In your mind, you have a concept of a car and a concept of a truck **based on similar features or behaviours**.
 

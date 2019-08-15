@@ -1,4 +1,4 @@
-In GSQ, we use **data profiles** to create a common understanding of a thing, its properties, its attributes, and its relationship to other things.
+In GSQ, we use **data profiles** to create a common understanding of a thing - its properties, its attributes, and its relationship to other things.
 
 This data profile consists of:
 1. A data model diagram using the [UML class diagram notation](https://en.wikipedia.org/wiki/Class_diagram)

@@ -42,7 +42,7 @@ We use arrows to define relationship between things. The four arrows are:
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-arrows.svg"><br>
 Figure 3: Diagram arrows</p>
 
-## What is cardinality
+## What is cardinality?
 We explain the relationship between one thing and another thing using with the following [cardinality](https://en.wikipedia.org/wiki/Cardinality_(data_modeling)) notation:  
 ```[1]``` - exactly one  
 ```[0..1]``` - zero or one  

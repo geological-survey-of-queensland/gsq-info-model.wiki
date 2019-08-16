@@ -1,29 +1,38 @@
-In GSQ, we use **data profiles** to create a common understanding of a thing - its properties, its attributes, and its relationship to other things.
+In GSQ, we use **data profiles** to create a common understanding of a thing (class) - its properties, its attributes, and its relationship to other things (classes).
 
 This data profile consists of:
-1. A data model diagram using the [UML class diagram notation](https://en.wikipedia.org/wiki/Class_diagram)
-2. Textual descriptions and guidance information
-3. Hyperlinks to associated information and vocabularies
+1. A data model diagram using the RDF Schema (Resource Description Framework Schema).
+2. Textual descriptions and guidance information.
+3. Hyperlinks to associated information and vocabularies.
 
 ## Objectives
 The data profile has the following objectives:
 1. Create a shared understanding of a thing in both diagrammatic and written forms.
+2. Form the basis of an ontology, expressing subject > predicate > object triples.
 2. Identify the controlled vocabularies required to describe the thing.
 3. Serve as the key input for more detailed design, e.g. implementation design for a database.
 
 ## What on earth is a class?
-A class is a concept - an idea of how something is, or how something should be done.
+According to the classical Aristotelian view, classes are discrete entities characterised by a set of features that are shared by their members. Put another way: what are the features that distinguish the category's members from nonmembers.
 
-#### An example  
+You use the term _class_ when you say the words _classification_ or _classify_.
+
+### Classification vs Categorisation
+* Categorisation is the process in which ideas and objects are recognised, differentiated and understood.  
+* Classification is the operation of distributing objects into classes or groups. It is related to categorisation.
+
+
+### An example  
 A car is a concept, an idea conceived in the mind. Imagine an alien lands and asks you "what is that shiny thing with four wheels you are driving"? You would say "It is a car". When the alien points to a larger shiny thing with 16 wheels, you would say "It is a truck". The alien is confused because the two things seem so similar. 
 
-In your mind, you have a concept of a car and a concept of a truck **based on similar features or behaviours**.
+In your mind, you have classified a car and classified a truck **based on similar features or behaviours**.
 
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/class-diagram.svg"><br>
 Figure 1: Classes and their relationships</p>
 
-## What is the difference between a class and an object?
+### What is the difference between a class and an object? What is the difference between a class and a resource?
+
 * Classes represent a concept of a thing - we model using classes
 * Objects represent instances of things - you may want to create an object model to prove a class model
 
@@ -34,7 +43,7 @@ Figure 2: Class vs object</p>
 ## What do the arrows mean?
 We use arrows to define relationship between things. The four arrows are:
 * **Inheritance** - represents an "is-a" relationship. In our diagram, the car is a _specialisation_ or _type_ of vehicle.  
-* **Association** - the two classes have a relationship, but have their own timelines. The association can be defined with relationship names (e.g. _has a_), cardinality, and other properties. In our diagram, the driver can go and drive a truck if the car is destroyed.  
+* **Association** - the two classes have a relationship, but have their own timelines. The association can be defined with relationship names (e.g. _has a_), cardinality, and other properties. In our diagram, the driver can go and drive a truck if the car is destroyed. NOTE: We call this 
 * **Implementation** - this is a realisation of the parent class, i.e. the child inherits the attributes and behaviours of the parent class. In our diagram the sports car inherits the steering wheel and driver relationships.
 * **Dependency** - one class depends on the other. In our diagram, the car depends on the steering wheel.  
 
@@ -62,3 +71,11 @@ Where necessary, we can express the cardinality relationship in both directions.
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/multi-cardinality.svg"><br>
 Figure 5: Cardinality for both relationships</p>
+
+## What are the different shapes?
+
+Where necessary, we can express the cardinality relationship in both directions. In the diagram below, we state that the car must have 4 tyres. We also state that a tyre can belong to either no cars or only one car.
+
+<p align="center">
+<img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-shapes.svg"><br>
+Figure 6: Diagram shapes</p>

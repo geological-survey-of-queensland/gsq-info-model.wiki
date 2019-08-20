@@ -12,6 +12,12 @@ The data profile has the following objectives:
 2. Identify the controlled vocabularies required to describe the thing.
 3. Serve as the key input for more detailed design, e.g. implementation design for a database.
 
+## What is an ontology?
+
+## What is SKOS
+
+[SKOS Core Guide](https://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20051102)
+
 ## What on earth is a class?
 According to the classical Aristotelian view, classes are discrete entities characterised by a set of features that are shared by their members. Put another way: what are the features that distinguish the category's members from nonmembers.
 
@@ -79,3 +85,11 @@ Where necessary, we can express the cardinality relationship in both directions.
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-shapes.svg"><br>
 Figure 6: Diagram shapes</p>
+
+## What are triples?
+
+Where necessary, we can express the cardinality relationship in both directions. In the diagram below, we state that the car must have 4 tyres. We also state that a tyre can belong to either no cars or only one car.
+
+<p align="center">
+<img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-shapes.svg"><br>
+Figure 7: Triples</p>

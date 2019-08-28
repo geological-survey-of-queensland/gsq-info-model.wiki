@@ -10,7 +10,7 @@
 
 ## Cardinality
 1. Test the cardinality between classes and between classes and their attributes.  
-_NOTE: Be careful about obscure cardinality cases. Sure, you might know of a particular cat has only two leg but 99.9999% of the time cats have four legs._
+_NOTE: Be careful about obscure cardinality cases. Sure, you might know of a particular cat has only two leg but 99.99% of the time cats have four legs._
 
 ## Vocabularies
 1. Check that properties (other than literals) are shown as vocabularies.

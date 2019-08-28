@@ -92,16 +92,5 @@ The shapes and shading that we use in our class diagram model are:
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-shapes.svg"><br>
 Figure 5: Diagram shapes</p>
 
-## What are triples?
-
-Where necessary, we can express the cardinality relationship in both directions. In the diagram below, we state that the car must have 4 tyres. We also state that a tyre can belong to either no cars or only one car.
-
-<p align="center">
-<img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-shapes.svg"><br>
-Figure 7: Triples</p>
-
-
 ## What is SKOS
-
-
 [SKOS Core Guide](https://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20051102)

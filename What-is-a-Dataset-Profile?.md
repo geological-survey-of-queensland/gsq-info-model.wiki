@@ -75,7 +75,7 @@ In the diagram above, `Car` is a class of thing that is a `sub class of` (specia
 The `2017 VW Golf Rego # ABC123` is an `instance of` `Car`, as in, it is a particular type of *thing* that is a `Car`.
 
 ## What is cardinality?
-We explain the ratio of the relationship between one thing and another thing using with the following [cardinality](https://en.wikipedia.org/wiki/Cardinality_(data_modeling)) notation:  
+We explain the numerical ratio of the relationships between things using with the following [cardinality](https://en.wikipedia.org/wiki/Cardinality_(data_modeling)) notation:  
 ```[1]``` - exactly one  
 ```[0..1]``` - zero or one  
 ```[0..*]``` - zero or many  

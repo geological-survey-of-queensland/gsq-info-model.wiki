@@ -1,9 +1,9 @@
-In GSQ, we use **dataset profiles** to create a common understanding of types of datasets - their properties, attributes, and relationship to other things (classes).
+In GSQ, we use **dataset profiles**, specialised data models about datasets' metadata, to create a common understanding of types of *datasets*.
 
-This data profile consists of:
-1. A dataset model diagram using the RDF Schema (Resource Description Framework Schema).
-2. Textual descriptions and guidance information.
-3. Hyperlinks to associated information and vocabularies.
+Out dataset profiles consists of:
+1. Model diagrams - to show parts of the profile graphically
+2. Textual descriptions and guidance information - to formally define the model and describe how to use it
+3. Associated vocabularies and other information objects - list terms used within profiles and so on
 
 All dataset profiles are based on the generic [DCAT dataset standard](https://www.w3.org/TR/vocab-dcat-2/).
 

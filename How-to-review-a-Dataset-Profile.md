@@ -1,4 +1,4 @@
-# Data Profile Review Checklist
+# Dataset Profile Review Checklist
 
 ## Classes
 1. Validate that the class is ???

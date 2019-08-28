@@ -70,6 +70,10 @@ We use arrows to define relationship between things. The four arrows are:
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-arrows.svg"><br>
 Figure 3: Diagram arrows</p>
 
+In the diagram above, `Car` is a class of thing that is a `sub class of` (specialised type of) `Vehicle`. `Sports Car` is a further `sub class` of `Car`. `Car`s have *one-and-only-one* `Driver`.
+
+The `2017 VW Golf Rego # ABC123` is an `instance of` `Car`, as in, it is a particular type of *thing* that is a `Car`.
+
 ## What is cardinality?
 We explain the ratio of the relationship between one thing and another thing using with the following [cardinality](https://en.wikipedia.org/wiki/Cardinality_(data_modeling)) notation:  
 ```[1]``` - exactly one  

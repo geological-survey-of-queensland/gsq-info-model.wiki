@@ -1,25 +1,31 @@
-In GSQ, we use **data profiles** to create a common understanding of a thing (class) - its properties, its attributes, and its relationship to other things (classes).
+In GSQ, we use **dataset profiles** to create a common understanding of types of datasets - their properties, attributes, and relationship to other things (classes).
 
 This data profile consists of:
-1. A data model diagram using the RDF Schema (Resource Description Framework Schema).
+1. A dataset model diagram using the RDF Schema (Resource Description Framework Schema).
 2. Textual descriptions and guidance information.
 3. Hyperlinks to associated information and vocabularies.
 
+All dataset profiles are based on the generic [DCAT dataset standard](https://www.w3.org/TR/vocab-dcat-2/).
+
 ## Objectives
-The data profile has the following objectives:
+The dataset profile has the following objectives:
 1. Create a shared understanding of a thing in both diagrammatic and written forms.
 2. Form the basis of an ontology, expressing subject > predicate > object triples.
 2. Identify the controlled vocabularies required to describe the thing.
 3. Serve as the key input for more detailed design, e.g. implementation design for a database.
 
 ## What is an ontology?
+An ontology is a formal way to describe data in a domain (formal data model).
 
-## What is SKOS
+For example, in the domain of "animals" you might define a type of thing called `Animal` and more specific types of `Animal` such as `Cats` and `Dogs`. You might go further and define the types of dogs and properties of them, e.g. number of legs.
 
-[SKOS Core Guide](https://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20051102)
+So, ontologies are a classification system that contain types of things and expected properties for them.
 
 ## What on earth is a class?
-According to the classical Aristotelian view, classes are discrete entities characterised by a set of features that are shared by their members. Put another way: what are the features that distinguish the category's members from nonmembers.
+A class is a collection of things characterised by common properties. Put another way: what are the features that distinguish the category's members from nonmembers.
+
+For example, what defines the class of mammals? A biologist would say "They have hair and mammary glands."
+My goldfish Nemo is not a mammal, but my dog Fido is.
 
 You use the term _class_ when you say the words _classification_ or _classify_.
 
@@ -45,6 +51,10 @@ Figure 1: Classes and their relationships</p>
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/class-v-object.svg"><br>
 Figure 2: Class vs object</p>
+
+## What is SKOS
+
+[SKOS Core Guide](https://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20051102)
 
 ## What do the arrows mean?
 We use arrows to define relationship between things. The four arrows are:

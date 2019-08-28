@@ -47,18 +47,15 @@ Figure 1: Classes and their relationships</p>
 
 ### What is the difference between a Class and an Object?
 
-* Classes define sets things (Cars)
-* Objects represent instances of things within classes. (My 2017 VW Golf registration number ABC123)
+* Classes define sets things (e.g. Cars)
+* Objects represent instances of things within classes (e.g. My 2017 VW Golf registration number ABC123)
 
-In GSQ, we model using classes. However, you may want to create an *object model* to prove a *class model*.
+In GSQ, we model using classes. We can then create an *object model* to prove a *class model*.
+From this, we can create databases or other data systems to hold the data.
 
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/class-v-object.svg"><br>
-Figure 2: Class vs object</p>
-
-## What is SKOS
-
-[SKOS Core Guide](https://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20051102)
+Figure 2: Class diagrams and object diagrams</p>
 
 ## What do the arrows mean?
 We use arrows to define relationship between things. The four arrows are:
@@ -72,13 +69,13 @@ We use arrows to define relationship between things. The four arrows are:
 Figure 3: Diagram arrows</p>
 
 ## What is cardinality?
-We explain the relationship between one thing and another thing using with the following [cardinality](https://en.wikipedia.org/wiki/Cardinality_(data_modeling)) notation:  
+We explain the ratio of the relationship between one thing and another thing using with the following [cardinality](https://en.wikipedia.org/wiki/Cardinality_(data_modeling)) notation:  
 ```[1]``` - exactly one  
 ```[0..1]``` - zero or one  
 ```[0..*]``` - zero or many  
 ```[*]``` - many  
 ```[1..*]``` one or many  
-```[e.g. 3..4]``` or ```[6]``` - exact number
+```[3..4]``` or ```[6]``` - exact number
 
 For example, in the diagram below, the car has exactly one driver and has one or more seats.
 
@@ -86,19 +83,15 @@ For example, in the diagram below, the car has exactly one driver and has one or
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/cardinality.svg"><br>
 Figure 4: Cardinality</p>
 
-Where necessary, we can express the cardinality relationship in both directions. In the diagram below, we state that the car must have 4 tyres. We also state that a tyre can belong to either no cars or only one car.
-
-<p align="center">
-<img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/multi-cardinality.svg"><br>
-Figure 5: Cardinality for both relationships</p>
-
-## What are the different shapes?
-
-Where necessary, we can express the cardinality relationship in both directions. In the diagram below, we state that the car must have 4 tyres. We also state that a tyre can belong to either no cars or only one car.
+## Shapes used in a class diagram
+The shapes that we use in our class diagram model are:  
+* owl:Class - 
+* GSQ Class - 
+* skos:Concept - 
 
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-shapes.svg"><br>
-Figure 6: Diagram shapes</p>
+Figure 5: Diagram shapes</p>
 
 ## What are triples?
 
@@ -107,3 +100,9 @@ Where necessary, we can express the cardinality relationship in both directions.
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-shapes.svg"><br>
 Figure 7: Triples</p>
+
+
+## What is SKOS
+
+
+[SKOS Core Guide](https://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20051102)

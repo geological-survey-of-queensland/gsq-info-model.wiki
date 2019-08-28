@@ -34,19 +34,23 @@ You use the term _class_ when you say the words _classification_ or _classify_.
 * Classification is the operation of distributing objects into classes or groups. It is related to categorisation.
 
 
-### An example  
-A car is a concept, an idea conceived in the mind. Imagine an alien lands and asks you "what is that shiny thing with four wheels you are driving"? You would say "It is a car". When the alien points to a larger shiny thing with 16 wheels, you would say "It is a truck". The alien is confused because the two things seem so similar. 
+### A full example  
+Of all the things in the world, we commonly call some of them "vehicles". Within vehicles, we commonly call some "cars" and some "trucks".
 
-In your mind, you have classified a car and classified a truck **based on similar features or behaviours**.
+Imagine an alien lands and asks you "what is that shiny thing with four wheels you are driving"? You would say "It is a car". When the alien points to a larger shiny thing with 16 wheels, you would say "It is a truck". The alien is confused because the two things seem so similar. You could then say "They are both vehicles - one is a truck vehicle, the other is a car vehicle".
+
+We have classified a car and classified a truck **based on similar features or behaviours**. In this instance, we have classified cars as having four wheels, for passenger transit, and under 2.5 tonnes in weight.
 
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/class-diagram.svg"><br>
 Figure 1: Classes and their relationships</p>
 
-### What is the difference between a class and an object? What is the difference between a class and a resource?
+### What is the difference between a Class and an Object?
 
-* Classes represent a concept of a thing - we model using classes
-* Objects represent instances of things - you may want to create an object model to prove a class model
+* Classes define sets things (Cars)
+* Objects represent instances of things within classes. (My 2017 VW Golf registration number ABC123)
+
+In GSQ, we model using classes. However, you may want to create an *object model* to prove a *class model*.
 
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/class-v-object.svg"><br>

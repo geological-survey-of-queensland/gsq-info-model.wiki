@@ -59,10 +59,9 @@ Figure 2: Class diagrams and object diagrams</p>
 
 ## What do the arrows mean?
 We use arrows to define relationship between things. The four arrows are:
-* **Inheritance** - represents an "is-a" relationship. In our diagram, the car is a _specialisation_ or _type_ of vehicle.  
-* **Association** - the two classes have a relationship, but have their own timelines. The association can be defined with relationship names (e.g. _has a_), cardinality, and other properties. In our diagram, the driver can go and drive a truck if the car is destroyed. NOTE: We call this 
-* **Implementation** - this is a realisation of the parent class, i.e. the child inherits the attributes and behaviours of the parent class. In our diagram the sports car inherits the steering wheel and driver relationships.
-* **Dependency** - one class depends on the other. In our diagram, the car depends on the steering wheel.  
+* **Sub class of ** - represents an "is-a" relationship. In our diagram, the car is a _specialisation_ or _sub type_ of vehicle.  
+* **Property** - two things have a relationship, but have their own timelines. The association can be defined with relationship names (e.g. _hasPart_), cardinality, and other properties.
+* **Instance of** - this is a realisation of the parent class, i.e. the child inherits the attributes and behaviours of the parent class. In our diagram the sports car inherits the steering wheel and driver relationships.
 
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-arrows.svg"><br>
@@ -84,10 +83,10 @@ For example, in the diagram below, the car has exactly one driver and has one or
 Figure 4: Cardinality</p>
 
 ## Shapes used in a class diagram
-The shapes that we use in our class diagram model are:  
-* owl:Class - 
-* GSQ Class - 
-* skos:Concept - 
+The shapes and shading that we use in our class diagram model are:  
+* owl:Class - This is a generic class that has been defined outside of GSQ, e.g. national, international   
+* GSQ Class - this is a GSQ defined class, something specific to GSQ   
+* skos:Concept - a term from a vocabulary used to further classify objects in the class
 
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-shapes.svg"><br>

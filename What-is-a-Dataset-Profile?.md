@@ -81,7 +81,7 @@ We explain the ratio of the relationship between one thing and another thing usi
 ```[0..*]``` - zero or many  
 ```[*]``` - many  
 ```[1..*]``` one or many  
-```[3..4]``` or ```[6]``` - exact number
+```[3..4]``` or ```[6]``` - number range or an exact number
 
 For example, in the diagram below, the car has exactly one driver and has one or more seats.
 

@@ -47,7 +47,7 @@ _NOTE: Be careful about obscure cardinality cases. Sure, you might know of a par
 1. Check that OWL classes and literals have the correct prefix defined  
   e.g. `geo:className`. Use http://prefix.cc/ to validate the prefix.  
 
-## Validate Sub-types
+## Validate Sub-Classes
 1. Where required, data profiles can include diagrams of sub-types of the main class.  
   e.g. For the `Survey` class diagram, we show a diagram for the sub-types `Seismic survey` and `Aerial geophysical survey` to help explain their unique properties.  
 2. Evaluate if sub-type diagrams and definitions are required for the main class.  

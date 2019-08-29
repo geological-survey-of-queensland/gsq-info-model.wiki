@@ -50,7 +50,7 @@ Figure 1: Classes and their relationships</p>
 
 ### What is the difference between a Class and an Object?
 
-* Classes define sets things (e.g. Cars)
+* Classes define sets of things (e.g. Cars)
 * Objects represent instances of things within classes (e.g. My 2017 VW Golf registration number ABC123)
 
 In GSQ, we model using classes. We can then create an *object model* to prove a *class model*.

@@ -3,7 +3,6 @@
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/profile-review-process.svg"><br>
 Figure 1: Dataset profile review process</p>
->>Edit: Peers should review the content prior to the custodian so that the custodians are presented with a more refined products, with a higher degree of consensus. -AI
 
 # Dataset Profile Review Checklist
 
@@ -37,16 +36,6 @@ Figure 1: Dataset profile review process</p>
 1. Test the cardinality between classes and the cardinality between classes and their properties.  
 _NOTE: Be careful about obscure cardinality cases. Sure, you might know of a particular cat has three legs but 99.99% of cats have four legs. If there are cardinality cases that are important, call these out in the textual description instead of the diagram._
 
-## Validate Literals
-1. Check that literals are defined to an international standard, e.g.  
-    a. Time ontology: https://www.w3.org/TR/owl-time/  
-    b. Quantities, Units, Dimensions and Data Types: http://www.qudt.org/2.1/catalog/qudt-catalog.html  
-    c. Geospatial: http://www.opengeospatial.org/standards/geosparql  
-
-## Validate Prefix
-1. Check that OWL classes and literals have the correct prefix defined  
-  e.g. `geo:className`. Use http://prefix.cc/ to validate the prefix.  
-
 ## Validate Sub-Classes
 1. Where required, data profiles can include diagrams of sub-class of the main class.  
   e.g. For the `Survey` class diagram, we show a diagram for the sub-class`Seismic survey` and `Aerial geophysical survey` to help explain their unique properties.  
@@ -56,9 +45,34 @@ _NOTE: Be careful about obscure cardinality cases. Sure, you might know of a par
 1. Some class relationships and class properties are temporal. Where this temporal nature is important at a conceptual level, this must be shown in the diagram. _NOTE: Temporal states are typically modelled at the logical modelling stage, not the conceptual modelling stage_  
 2. Check if temporal states are defined using [state machine diagrams](https://www.lucidchart.com/pages/uml-state-machine-diagram) or [sequence diagrams](https://www.lucidchart.com/pages/uml-sequence-diagram).  
 
+
+# Technical Review Checklist
+
+## Validate Literals
+1. Check that literals are defined to an international standard, e.g.  
+    a. Time ontology: https://www.w3.org/TR/owl-time/  
+    b. Quantities, Units, Dimensions and Data Types: http://www.qudt.org/2.1/catalog/qudt-catalog.html  
+    c. Geospatial: http://www.opengeospatial.org/standards/geosparql  
+
+## Validate Prefix
+1. Check that OWL classes and literals have the correct prefix defined  
+  e.g. `geo:className`. Use http://prefix.cc/ to validate the prefix. 
+
 ## Validate Arrows
 1. Check that the arrow types are shown in the diagram are correct.
 2. Check that the direction of the arrows are correct.
 
 ## Validate Notation
 1. Check that the correct symbology is used in the diagram.
+
+## Validate Github Dataset Profile Template
+1. Validate that the profile uses the template structure, i.e.  
+  a. Profile model with textual description.  
+  b. Sub-classes models with textual description (optional).  
+  c. Profile contents (links to Github folders).  
+  d. GSQ classes.  
+  e. OWL classes.  
+  f. Vocabularies.  
+  g. Licence.
+  h. Contacts.  
+  i. References (optional).  

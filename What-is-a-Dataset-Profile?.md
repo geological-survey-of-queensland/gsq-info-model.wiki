@@ -25,7 +25,7 @@ For example, in the domain of "animals" you might define a type of thing called 
 So, ontologies are a classification system that contain types of things and expected properties for them.
 
 ## What on earth is a class?
-A class is a collection of things characterised by common properties. Put another way: what are the features that distinguish the category's members from nonmembers.
+A class is a collection of things characterised by common properties. Put another way: what are the features that distinguish the class' members from nonmembers.
 
 For example, what defines the class of mammals? A biologist would say "They have hair and mammary glands."
 My goldfish Nemo is not a mammal, but my dog Fido is.

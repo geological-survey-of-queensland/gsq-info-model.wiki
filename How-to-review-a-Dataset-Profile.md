@@ -7,11 +7,12 @@ Figure 1: Dataset profile review process</p>
 # Dataset Profile Review Checklist
 
 ## Validate Classes
-1. Validate that the central class defines a class not an object.
-2. Check that the name of the class uses simple language and clearly articulates the meaning of the class.  
-3. Check if a GSQ class could be replaced with an OWL class instead.
-4. Check that the important Class to Class relationships are defined, e.g. `Survey` class is related to `Sample` class.
-5. Check for [provenance](https://www.w3.org/TR/prov-o/) relationships between classes, especially prov:wasGeneratedBy and prov:wasDerivedFrom.
+1. Validate that the central thing in the Profile is a `Class`, not an `Object`.
+2. Check if a you class can be replaced with an already-defined class from an existing ontology.
+3. Check that the name of the class uses simple language and clearly articulates its meaning.  
+4. Ensure that a textual definition of the Class is present of the form "Class_X is a Class (that|is|...)..." which defines the class by indicating its necessary properties.
+5. Check that the important Class-to-Class relationships are defined, e.g. `Survey` class is related to `Sample` class.
+6. Check for [provenance](https://www.w3.org/TR/prov-o/) relationships between classes, especially `prov:wasGeneratedBy` and `prov:wasDerivedFrom`. It's important to know how things come into being.
 
 ## Validate Level 0, 1, 2 Diagram Breakdown
 1. Validate that the core data model (level 0) focuses on the key classes and properties.  

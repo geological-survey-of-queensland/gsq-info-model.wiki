@@ -4,6 +4,7 @@
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/profile-review-process.svg"><br>
 Figure 1: Dataset profile review process</p>
 >>Edit: Peers should review the content prior to the custodian so that the custodians are presented with a more refined products, with a higher degree of consensus. -AI
+
 # Dataset Profile Review Checklist
 
 ## Validate Classes

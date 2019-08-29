@@ -6,49 +6,49 @@ Figure 1: Dataset profile review process</p>
 
 # Dataset Profile Review Checklist
 
-## Classes
+## Validate Classes
 1. Validate that the central class defines a class not an instance.
 2. Check that the name of the class uses simple language and clearly articulates the meaning of the class.  
 3. Check if a GSQ class could be replaced with an OWL class instead.
 4. Check that the important Class to Class relationships are defined, e.g. `Survey` class is related to `Sample` class.
 5. Check for [provenance](https://www.w3.org/TR/prov-o/) relationships between classes, especially prov:wasGeneratedBy and prov:wasDerivedFrom.
 
-## Diagram Level 0,1,2 breakdown
+## Validate Level 0, 1, 2 Diagram Breakdown
 1. Validate that the core data model (level 0) focuses on the key classes and properties.  
 2. Check that the level 0 model is not overly-complex as it will be difficult for the new reader to understand.  
 3. Evaluate if level 1 and level 2 data models should be created to communicate complex ideas.
 
-## Properties
+## Validate Properties
 1. Check that the essential properties are shown, i.e. if you took the property away, the class would be "destroyed", i.e. the thing is no longer the thing.  
 2. Check that the property describes the [essence](https://en.wikipedia.org/wiki/Essence), not the [accident[(https://en.wikipedia.org/wiki/Accident_(philosophy)) of the class. See also [Essential vs Accidental Properties](https://plato.stanford.edu/entries/essential-accidental/).  
 3. Check that the predicate is labeled on the arrow between the class and the property.  
 4. If the property is an OWL class, the predicate must be come from those defined in the OWL class.  
 
-## Vocabularies
+## Validate Vocabularies
 1. Check that properties (other than literals) are shown as vocabularies.  
 2. Check if a vocabulary could be based on an international or national standard instead of using a custom GSQ vocabulary.  
 3. Check that vocabulary names are specific to their function. e.g. `Cat type` is bad. `Cat species` is good.  
 4. For diagram readability, not all vocabularies need to be shown in the diagram. However, verify that all of the vocabularies used in the profile are listed in the textual vocabulary list.  
 
-## Cardinality
+## Validate Cardinality
 1. Test the cardinality between classes and the cardinality between classes and their properties.  
 _NOTE: Be careful about obscure cardinality cases. Sure, you might know of a particular cat has three legs but 99.99% of cats have four legs. If there are cardinality cases that are important, call these out in the textual description instead of the diagram._
 
-## Literals
+## Validate Literals
 1. Check that literals are defined to an international standard, e.g.  
     a. Time ontology: https://www.w3.org/TR/owl-time/  
     b. Quantities, Units, Dimensions and Data Types: http://www.qudt.org/2.1/catalog/qudt-catalog.html  
     c. Geospatial: http://www.opengeospatial.org/standards/geosparql  
 
-## Prefix
+## Validate Prefix
 1. Check that OWL classes and literals have the correct prefix defined  
   e.g. `geo:className`. Use http://prefix.cc/ to validate the prefix.  
 
-## Sub-types
+## Validate Sub-types
 1. Where required, data profiles can include diagrams of sub-types of the main class.  
   e.g. For the `Survey` class diagram, we show a diagram for the sub-types `Seismic survey` and `Aerial geophysical survey` to help explain their unique properties.  
 2. Evaluate if sub-type diagrams and definitions are required for the main class.  
 
-## Temporal states
+## Validate Temporal States
 1. Some class relationships and class properties are temporal. Where this temporal nature is important at a conceptual level, this must be shown in the diagram. _NOTE: Temporal states are typically modelled at the logical modelling stage, not the conceptual modelling stage_  
 2. Check if temporal states are defined using [state machine diagrams](https://www.lucidchart.com/pages/uml-state-machine-diagram) or [sequence diagrams](https://www.lucidchart.com/pages/uml-sequence-diagram).  

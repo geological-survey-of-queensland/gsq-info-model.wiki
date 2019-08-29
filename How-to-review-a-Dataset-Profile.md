@@ -73,6 +73,6 @@ _NOTE: Be careful about obscure cardinality cases. Sure, you might know of a par
   d. GSQ classes.  
   e. OWL classes.  
   f. Vocabularies.  
-  g. Licence.
+  g. Licence.  
   h. Contacts.  
   i. References (optional).  

@@ -48,9 +48,9 @@ _NOTE: Be careful about obscure cardinality cases. Sure, you might know of a par
   e.g. `geo:className`. Use http://prefix.cc/ to validate the prefix.  
 
 ## Validate Sub-Classes
-1. Where required, data profiles can include diagrams of sub-types of the main class.  
-  e.g. For the `Survey` class diagram, we show a diagram for the sub-types `Seismic survey` and `Aerial geophysical survey` to help explain their unique properties.  
-2. Evaluate if sub-type diagrams and definitions are required for the main class.  
+1. Where required, data profiles can include diagrams of sub-class of the main class.  
+  e.g. For the `Survey` class diagram, we show a diagram for the sub-class`Seismic survey` and `Aerial geophysical survey` to help explain their unique properties.  
+2. Evaluate if sub-class diagrams and definitions are required for the main class.  
 
 ## Validate Temporal States
 1. Some class relationships and class properties are temporal. Where this temporal nature is important at a conceptual level, this must be shown in the diagram. _NOTE: Temporal states are typically modelled at the logical modelling stage, not the conceptual modelling stage_  

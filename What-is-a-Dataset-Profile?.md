@@ -30,7 +30,7 @@ A class is a collection of things characterised by common properties. Put anothe
 For example, what defines the class of mammals? A biologist would say "They have hair and mammary glands."
 My goldfish Nemo is not a mammal, but my dog Fido is.
 
-You use the term _class_ when you say the words _classification_ or _classify_.
+You use the term _class_ when you use the words _classification_ or _classify_.
 
 ### Classification vs Categorisation
 * Categorisation is the process in which ideas and objects are recognised, differentiated and understood.  

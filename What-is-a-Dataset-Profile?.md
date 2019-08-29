@@ -101,3 +101,8 @@ Figure 5: Diagram shapes</p>
 
 ## What is SKOS
 [SKOS Core Guide](https://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20051102)
+
+## References
+<a href="ref-1"></a>[1] Atkinson, Coyle, Isaac & Car (2019) *Profile Guidance*. W3C Editor's Draft. <https://w3c.github.io/dxwg/profiles/>  
+
+<a href="ref-2"></a>[2] Atkinson & Car (2019), "The Profiles Ontology", W3C Recommendation - First Public Working Draft. World Wide Web Consortium. <https://www.w3.org/TR/dx-prof>

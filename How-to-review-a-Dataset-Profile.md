@@ -57,3 +57,6 @@ _NOTE: Be careful about obscure cardinality cases. Sure, you might know of a par
 ## Validate Arrows
 1. Check that the arrow types are shown in the diagram are correct.
 2. Check that the direction of the arrows are correct.
+
+## Validate Notation
+1. Check that the correct symbology is used in the diagram.

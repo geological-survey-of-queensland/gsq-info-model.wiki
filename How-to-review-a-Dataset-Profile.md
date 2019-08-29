@@ -22,7 +22,8 @@ Figure 1: Dataset profile review process</p>
 1. Check that the essential properties are shown, i.e. if you took the property away, the class would be "destroyed", i.e. the thing is no longer the thing.  
 2. Check that the property describes the [essence](https://en.wikipedia.org/wiki/Essence), not the [accident[(https://en.wikipedia.org/wiki/Accident_(philosophy)) of the class. See also [Essential vs Accidental Properties](https://plato.stanford.edu/entries/essential-accidental/).  
 3. Check that the predicate is labeled on the arrow between the class and the property.  
-4. If the property is an OWL class, the predicate must be come from those defined in the OWL class.  
+4. If the property is an OWL class, the predicate must be come from those defined in the OWL class. 
+5. If the property is a `Dataset` property, validate that the properties are based on the generic [DCAT dataset's metadata standard](https://www.w3.org/TR/vocab-dcat-2/).  
 
 ## Validate Vocabularies
 1. Check that properties (other than literals) are shown as vocabularies.  

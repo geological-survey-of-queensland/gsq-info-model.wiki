@@ -7,7 +7,7 @@ Figure 1: Dataset profile review process</p>
 # Dataset Profile Review Checklist
 
 ## Validate Classes
-1. Validate that the central class defines a class not an instance.
+1. Validate that the central class defines a class not an object.
 2. Check that the name of the class uses simple language and clearly articulates the meaning of the class.  
 3. Check if a GSQ class could be replaced with an OWL class instead.
 4. Check that the important Class to Class relationships are defined, e.g. `Survey` class is related to `Sample` class.
@@ -53,3 +53,7 @@ _NOTE: Be careful about obscure cardinality cases. Sure, you might know of a par
 ## Validate Temporal States
 1. Some class relationships and class properties are temporal. Where this temporal nature is important at a conceptual level, this must be shown in the diagram. _NOTE: Temporal states are typically modelled at the logical modelling stage, not the conceptual modelling stage_  
 2. Check if temporal states are defined using [state machine diagrams](https://www.lucidchart.com/pages/uml-state-machine-diagram) or [sequence diagrams](https://www.lucidchart.com/pages/uml-sequence-diagram).  
+
+## Validate Arrows
+1. Check that the arrow types are shown in the diagram are correct.
+2. Check that the direction of the arrows are correct.

@@ -63,4 +63,4 @@
 
 # Step 6. Request a profile review
 1. If you've completed editing the profile, you can request a review.  
-  See the instructions at [Request a profile review](https://github.com/geological-survey-of-queensland/gsq-info-model/wiki/Request-a-profile-review)
+  See the instructions at [How to request a profile review](https://github.com/geological-survey-of-queensland/gsq-info-model/wiki/How-to-request-a-profile-review)

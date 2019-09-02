@@ -21,7 +21,7 @@
   dct:Agent - a person, an organisation, or group  
   literal - a measurement or statement of fact, e.g. hole depth, creator, modified date  
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-shapes.svg">
-3. Use the following arrows to define relationship between things:
+3. Use the following arrows to define relationship between things:  
   * **Property** - two things have a relationship, but have their own timelines. The association can be defined with relationship names (e.g. _hasPart_), cardinality, and other properties.  
   * **Sub class of** - represents an "is-a" relationship. In our diagram, the car is a _specialisation_ or _sub-type_ of vehicle.  
   * **Instance of** - this is a realisation of the parent class, i.e. the child inherits the attributes and behaviours of the parent class. In our diagram the sports car inherits the steering wheel and driver relationships.  

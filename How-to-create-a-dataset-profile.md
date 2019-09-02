@@ -9,5 +9,4 @@
   c. **Description** = A short description
   d. **Public/Private** = Set to Public
   e. Click the **Create repository from template** button
-
-<img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/create-repo-from-template.png">
+<img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/create-repo-from-template.png" style="border-style: solid;border-width:1px">

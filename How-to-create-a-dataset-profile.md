@@ -39,7 +39,7 @@
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/cardinality.svg">
 
-# Step 3. Create subclasses if required
+# Step 3. Create subclass diagrams (if required)
 1. Create a subclass diagram where necessary to educate the reader. e.g. A survey profile shows a seismic survey subclass - a specific type of survey.
 
 # Step 4. Create a [Github branch](https://help.github.com/en/articles/about-branches)

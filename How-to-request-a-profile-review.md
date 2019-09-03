@@ -1,5 +1,14 @@
-1. Receive request review
-2. 
+# Step 0: Introduction to dataset profile reviews
+
+## Workflow for dataset profile reviews
+<p align="center">
+<img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/profile-review-process.svg"><br>
+Figure 1: Dataset profile review process</p>
+
+## State changes for dataset profile
+<p align="center">
+<img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/state-diagram-profile-vocab-review.svg"><br>
+Figure 2: Dataset profile state changes</p>
 
 # Step 1. Request peer review 
 
@@ -68,14 +77,14 @@
 ![for-tech-review branch](https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/github-custodian-review-branch.png)
  
 3. Switch to the **_for-custodian-review_** branch if you haven't already.  
-4. When the profile is ready for tech review, change the **Profile Status** at the bottom of the README.md to "Custodian approved".  
+4. When the profile is ready for custodian review, change the **Profile Status** at the bottom of the README.md to "Custodian approved".  
 5. Click the **New pull request** button. Note: the **Compare & pull request** button does the same thing.  
 
 ![Github pull request](https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/github-pull-request-custodian.png)
 
 6. On the **Open a pull request** screen, do the following:  
   a. Check that the comparison is between **base:master** and **compare:for-custodian-review**  
-  b. Enter "Please custodian review" or other meaningful title in the title field.
+  b. Enter "Please perform custodian review" or other meaningful title in the title field.
   c. Click the **Reviewers** cog and select the Data Custodian.  
   d. Click the green **Create pull request button**.  
 
@@ -86,3 +95,5 @@
 9. When the Data Custodian has completed their review, they can approve the pull request.  
 10. The **_for-custodian-review_** branch is now merged into the **_master_** with the status of "Custodian approved".
 11. You can now delete the **_for-custodian-review_** branch (if not already done by the reviewer).
+12. You've done it! :grin:
+

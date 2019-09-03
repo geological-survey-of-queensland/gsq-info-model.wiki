@@ -58,7 +58,7 @@
 10. The **_for-tech-review_** branch is now merged into the **_master_** with the status of "Tech reviewed".
 11. You can now delete the **_for-tech-review_** branch (if not already done by the tech reviewer).
 
-# Step 3. Request data custodian review
+# Step 3. Request Data Custodian review
 
 ![Github branch tech review flow](https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/github-branch-custodian-flow.png)
 

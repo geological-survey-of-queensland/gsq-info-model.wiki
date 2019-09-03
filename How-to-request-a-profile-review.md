@@ -40,7 +40,7 @@
 3. On the **Open a pull request** screen, do the following:  
   a. Check that the comparison is between **base:master** and **compare:for-tech-review**  
   b. Enter "Please tech review" or other meaningful title in the title field. e.g. If this is a second tech review, enter "Tech review version 2".  
-  c. Click the **Reviewers** button and select the group **geological-survey-of-queensland/data-managers Data Managers **.  
+  c. Click the **Reviewers** button and select the group **geological-survey-of-queensland/data-managers Data Managers**.  
   d. Click the green **Create pull request button**.  
 
 ![Github pull request details](https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/github-pull-request-details.png)

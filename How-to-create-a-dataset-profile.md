@@ -49,9 +49,10 @@
 3. Click **Create branch:...** under the form field.   
 <p align="center"><img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/create-github-branch.png">
 
-4. Select the branch you just created from the **Branch** selector drop-down.
+4. Select the branch you just created from the **Branch** selector drop-down (it should happen automatically).  
 > NOTE: We use a branch to work on the model without affecting the master branch.  
 > Each repository has one master branch, and can have multiple other "working" branches.  
+> We add your surname to the branch name so multiple users can each have their own branch.  
 > When you're satisfied with the changes in your development branch, you can open a pull request to merge your branch into the master branch.  
 
 # Step 5. Edit the Github README.md

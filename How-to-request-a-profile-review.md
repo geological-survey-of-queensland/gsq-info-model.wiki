@@ -27,17 +27,20 @@
 
 # Step 2. Request technical review
 
-![Github branch dev flow](https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/github-branch-tech-flow.png)
+![Github branch tech review flow](https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/github-branch-tech-flow.png)
 
 1. Ensure that you are working on the **_master_** branch in Github.  
-2. Create a new branch off the master called "for-tech-review".  
-3. When the profile is ready for tech review, change the **Profile Status** at the bottom of the README.md to "Tech reviewed".  
-4. Switch to the **_for-tech-review_** branch if you haven't already.  
-3. Click the **New pull request** button. Note: the **Compare & pull request** button does the same thing.  
+2. Create a new branch off the master called "for-tech-review". 
+
+![for-tech-review branch](https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/github-tech-review-branch.png)
+ 
+3. Switch to the **_for-tech-review_** branch if you haven't already.  
+4. When the profile is ready for tech review, change the **Profile Status** at the bottom of the README.md to "Tech reviewed".  
+5. Click the **New pull request** button. Note: the **Compare & pull request** button does the same thing.  
 
 ![Github pull request](https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/github-pull-request.png)
 
-3. On the **Open a pull request** screen, do the following:  
+6. On the **Open a pull request** screen, do the following:  
   a. Check that the comparison is between **base:master** and **compare:for-tech-review**  
   b. Enter "Please tech review" or other meaningful title in the title field. e.g. If this is a second tech review, enter "Tech review version 2".  
   c. Click the **Reviewers** button and select the group **geological-survey-of-queensland/data-managers Data Managers**.  
@@ -45,8 +48,8 @@
 
 ![Github pull request details](https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/github-pull-request-details.png)
 
-4. The tech reviewers will receive a request to review the profile. See [How to review a Dataset Profile](https://github.com/geological-survey-of-queensland/gsq-info-model/wiki/How-to-review-a-Dataset-Profile)  
-5. Make changes to the **_for-tech-review_** branch if peer reviewers request such.  
-6. When the tech reviewers have completed their review, they can approve the request.  
-7. The _for-tech-review_ branch is now merged into the **_master_** with the status of "Tech reviewed".
-8. You can now delete the **_for-tech-review_** branch (if not already done by the tech reviewer).
+7. The tech reviewers will receive a request to review the profile. See [How to review a Dataset Profile](https://github.com/geological-survey-of-queensland/gsq-info-model/wiki/How-to-review-a-Dataset-Profile)  
+8. Make changes to the **_for-tech-review_** branch if peer reviewers request such.  
+9. When the tech reviewers have completed their review, they can approve the request.  
+10. The _for-tech-review_ branch is now merged into the **_master_** with the status of "Tech reviewed".
+11. You can now delete the **_for-tech-review_** branch (if not already done by the tech reviewer).

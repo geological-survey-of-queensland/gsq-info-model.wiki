@@ -1,3 +1,9 @@
+We use the concept of a **class** to describe our datasets and related entities and events.
+
+A class is a collection of things characterised by common properties. Put another way: what are the features that distinguish the class' members from nonmembers. 
+
+A class describes the **essence** of a thing.  
+
 ## Essence vs Accident
 
 The concept of **essence** originates with Aristotle who used the Greek expression to _ti ên einai_ literally meaning "_the what it was to be_" and corresponding to the shorter phrase to _ti esti_ literally meaning "_the what it is_". Latin translators coined the word essentia (English "essence") to represent the whole expression. 

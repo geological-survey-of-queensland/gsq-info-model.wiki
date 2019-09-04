@@ -5,7 +5,7 @@ Out dataset profiles consists of:
   -- to show parts of the profile graphically
 2. Textual descriptions and guidance information  
   -- to formally define the model and describe how to use it
-3. Machine-readable specifications
+3. Machine-readable specifications  
   -- to allow for the validation of dataset metadata instances against the profile
 4. Associated vocabularies and other information objects  
   -- list terms used within profiles and so on
@@ -45,14 +45,14 @@ So, using this definition, my goldfish Nemo is not a mammal, but my dog Fido is 
 Some properties are critical (necessary) for things to have in order to be considered part of a particular class, like young nourishment by mammary gland milk for "mammals", others are peripheral and not class-specific, e.g. both mammal and non-mammal animals might have a weight of between 2 and 5kg, perhaps a dog and a turtle.
 
 ### Classification vs Categorisation
-In general English, we don't have a hard destinction between the words *classification* & *categorisation*. 
+In general English, we don't have a hard distinction between the words *classification* & *categorisation*. In GSQ modelling, we will use the terms to mean slightly different things:
 
-* Categorisation is the process in which ideas and objects are recognised, differentiated and understood.  
-* Classification is the operation of distributing objects into classes or groups. It is related to categorisation.
+* *categorisation* is the general process in which ideas and objects are recognised, differentiated and understood.  
+* *classification* is the operation of distributing objects (individual things) into classes. It is a specific form of categorisation.
 
 
-### A full example  
-Of all the things in the world, we commonly call some of them "vehicles". Within vehicles, we commonly call some "cars" and some "trucks".
+### A full modelling example - Cars 
+Of all the things in the world, we commonly call some of them "vehicles". Of all the vehicles, some we commonly call "cars" and others "trucks".
 
 Imagine an alien lands and asks you "what is that shiny thing with four wheels you are driving"? You would say "It is a car". When the alien points to a larger shiny thing with 16 wheels, you would say "It is a truck". The alien is confused because the two things seem so similar. You could then say "They are both vehicles - one is a truck vehicle, the other is a car vehicle".
 
@@ -62,20 +62,25 @@ We have classified a car and classified a truck **based on similar features or b
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/class-diagram.svg"><br>
 Figure 1: Classes and their relationships</p>
 
-### What is the difference between a Class and an Object?
+`Vehicle` is a class of thing  
+`Car` & `Truck` are subclasses of `Vehicle`
+
+It may be, by our definitions, that no single `Vehicle` can be further classified as both a `Car` & a `Truck`. Such a requirement can be defined in a formal model.
+
+### What is the difference between Class, Object, Instance, Item, Thing?
 
 * Classes define sets of things (e.g. Cars)
-* Objects represent instances of things within classes (e.g. My 2017 VW Golf registration number ABC123)
+* Objects/instances are specific things - individuals as they are also called - within classes 
+  * e.g. My 2017 VW Golf registration number ABC123 is an *instance of* Car
 
-In GSQ, we model using classes. We can then create an *object model* to prove a *class model*.
-From this, we can create databases or other data systems to hold the data.
+In GSQ we can then create an *object model* to prove a *class model* by showing instances of things classified according to the classes. From this, we can create databases or other data systems to hold the data.
 
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/class-v-object.svg"><br>
 Figure 2: Class diagrams and object diagrams</p>
 
-## What do the arrows mean?
-We use arrows to define relationship between things. The four arrows are:
+### What do the arrows mean?
+We use arrows to define relationship between things. The three arrow types are:
 * **Property** - two things have a relationship, but have their own timelines. The association can be defined with relationship names (e.g. _hasPart_), cardinality, and other properties.  
 * **Sub class of** - represents an "is-a" relationship. In our diagram, the car is a _specialisation_ or _sub-type_ of vehicle.  
 * **Instance of** - this is a realisation of the parent class, i.e. the child inherits the attributes and behaviours of the parent class. In our diagram the sports car inherits the steering wheel and driver relationships.  
@@ -84,11 +89,11 @@ We use arrows to define relationship between things. The four arrows are:
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-arrows.svg"><br>
 Figure 3: Diagram arrows</p>
 
-In the diagram above, `Car` is a class of thing that is a `sub class of` (specialised type of) `Vehicle`. `Sports Car` is a further `sub class` of `Car`. `Car`s have *one-and-only-one* `Driver`.
+In the diagram above, `Car` is a class of thing that is a *sub class of* (specialised type of) `Vehicle`. `Sports Car` is a further subclass` of `Car`. `Car`s have *one-and-only-one* `Driver` (perhaps only at any particular point in time!).
 
-The `2017 VW Golf Rego # ABC123` is an `instance of` `Car`, as in, it is a particular type of *thing* that is a `Car`.
+The `2017 VW Golf Rego # ABC123` is an *instance of* `Car`,  that is, it is a particular type of *thing* that we classify as a `Car` based on some of its properties. Here too, this VW Golf is not a `Truck` again, based on particular properties.
 
-## What is cardinality?
+### What is cardinality?
 We explain the numerical ratio of the relationships between things using with the following [cardinality](https://en.wikipedia.org/wiki/Cardinality_(data_modeling)) notation:  
 ```[1]``` - exactly one  
 ```[0..1]``` - zero or one  

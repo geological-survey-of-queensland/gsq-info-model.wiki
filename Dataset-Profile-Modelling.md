@@ -1,6 +1,23 @@
-In GSQ, we use **dataset profiles** -- specialised data models about datasets' metadata -- to create common understanding about types of *datasets*.
+### Contents
+* Intro
+* Objectives
+* Formal data modelling
+  * Ontology Example
+  * Classes & Properties
+  * Classification vs Categorisation
+  * A full modelling example - Cars 
+  * What is the difference between Class, Object, Instance, Item, Thing?
+  * What do the arrows mean?
+  * What is cardinality?
+  * Shapes and shades in diagrams
+* What is SKOS?
+  * SKOS term use in ontologies
+* References
 
-Out dataset profiles consists of:
+## Intro
+In GSQ, we use **dataset profiles** -- specialised data models about datasets' metadata -- to create common understanding about types of *datasets*. We also use other kinds of profiles to model other things such as a Boreholes profiles to model boreholes, wellbores etc.
+
+Our profiles consists of:
 1. Model diagrams  
   -- to show parts of the profile graphically
 2. Textual descriptions and guidance information  
@@ -13,7 +30,7 @@ Out dataset profiles consists of:
 All GSQ *dataset profiles* are based on the generic [DCAT dataset's metadata standard](https://www.w3.org/TR/vocab-dcat-2/) in the way they characterise a dataset in general.
 
 ## Objectives
-The dataset profile has the following objectives:
+Our modelling has the following objectives:
 1. Create a shared understanding of a thing in both human- and machine-readable forms.
 2. Manage the controlled vocabularies required to describe the thing.
 3. Serve as the key input for more systems design
@@ -31,7 +48,7 @@ In the domain of "animals" you might define a type of thing (a *class*) called `
 
 So, ontologies are a classification system that contain types of things and expected properties for them.
 
-## Classes & Properties
+### Classes & Properties
 We use the term _class_ within the words _classification_ or _classify_ as these actions are all about putting things in classes.
 
 A class is a collection of things characterised by common properties. To establish a class we can ask: what are the features that distinguish a set of individuals (members of the class) from other individuals (non-members).
@@ -51,7 +68,7 @@ In general English, we don't have a hard distinction between the words *classifi
 * *classification* is the operation of distributing objects (individual things) into classes. It is a specific form of categorisation.
 
 
-### A full modelling example - Cars 
+### A full modelling example - Vehicles 
 Of all the things in the world, we commonly call some of them "vehicles". Of all the vehicles, some we commonly call "cars" and others "trucks".
 
 Imagine an alien lands and asks you "what is that shiny thing with four wheels you are driving"? You would say "It is a car". When the alien points to a larger shiny thing with 16 wheels, you would say "It is a truck". The alien is confused because the two things seem so similar. You could then say "They are both vehicles - one is a truck vehicle, the other is a car vehicle".
@@ -108,7 +125,7 @@ For example, in the diagram below, the car has exactly one driver and has one or
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/cardinality.svg"><br>
 Figure 4: Cardinality</p>
 
-## Shapes and shades in diagrams
+### Shapes and shades in diagrams
 The shapes and shading that we use in our profile modelling diagrams are:  
 
 <p align="center">
@@ -133,7 +150,7 @@ SKOS is a formal data model - Simple Knowledge Organization System - "for expres
 
 At GSQ, we use SKOS to characterise various scientific and management controlled lists of terms. Examples:
 
-* [CGI Contact Type](https://vocabs.gsq.digital/vocabulary/rva-52](https://vocabs.gsq.digital/vocabulary/rva-52)     
+* [CGI Contact Type](https://vocabs.gsq.digital/vocabulary/rva-52)     
   * used by GSQ for categorising rock contact types - a geological sciences concepts
 * [Data Access Rights](https://vocabs.gsq.digital/vocabulary/data-access)
   * used for listing all the types of access to data that our catalogues provide - a management set of concepts

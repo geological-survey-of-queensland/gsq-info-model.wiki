@@ -29,6 +29,10 @@ Our profiles consists of:
 
 All GSQ *dataset profiles* are based on the generic [DCAT dataset's metadata standard](https://www.w3.org/TR/vocab-dcat-2/) in the way they characterise a dataset in general.
 
+Other profiles are based on international standards for particular types of things, e.g. our models for spatial objects (geological features) are based on the [GeoSPARQL](https://www.opengeospatial.org/standards/geosparql) standard.
+
+Whatever the specifics, our modelling always has the same objectives.
+
 ## Objectives
 Our modelling has the following objectives:
 1. Create a shared understanding of a thing in both human- and machine-readable forms.

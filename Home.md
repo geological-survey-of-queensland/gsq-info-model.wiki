@@ -11,3 +11,7 @@ Read [The philosophy of things](https://github.com/geological-survey-of-queensla
 
 ## Reviewing a profile?
 Read [How to review a dataset profile](https://github.com/geological-survey-of-queensland/gsq-info-model/wiki/How-to-review-a-Dataset-Profile)
+
+Watch [Introduction to GitHub Walkthrough](https://www.youtube.com/watch?v=sz6zfrQpCQg) (21:26)
+
+Watch [How to comment on Lucidchart diagrams](https://www.youtube.com/watch?v=uPkm659ePzI) (3:45)

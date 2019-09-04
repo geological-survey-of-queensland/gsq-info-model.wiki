@@ -63,7 +63,7 @@ For example, what defines the class of mammals? The [Merriam-Webster dictionary 
 
 So, using this definition, my goldfish Nemo is not a mammal, but my dog Fido is and I am.
 
-Some properties are critical (necessary) for things to have in order to be considered part of a particular class, like young nourishment by mammary gland milk for "mammals", others are peripheral and not class-specific, e.g. both mammal and non-mammal animals might have a weight of between 2 and 5kg, perhaps a dog and a turtle.
+Some properties are essential for things to have in order to be considered part of a particular class, like young nourishment by mammary gland milk for "mammals", others are peripheral (accidental) and not class-specific, e.g. both mammal and non-mammal animals might have a weight of between 2 and 5kg, perhaps a dog and a tortoise.
 
 ### Classification vs Categorisation
 In general English, we don't have a hard distinction between the words *classification* & *categorisation*. In GSQ modelling, we will use the terms to mean slightly different things:

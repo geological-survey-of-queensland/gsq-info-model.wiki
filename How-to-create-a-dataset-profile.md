@@ -1,3 +1,6 @@
+# Step 0: Modelling knowledge check
+Ensure you're familiar with GSQ's approach to [Formal Modelling](https://github.com/geological-survey-of-queensland/gsq-info-model/wiki/Formal-Modelling).
+
 # Step 1. Copy the GSQ dataset profile template
 1. Go to the GSQ dataset profile at https://github.com/geological-survey-of-queensland/gsq-profile-template  
 2. Click the **Use this template** green button.  

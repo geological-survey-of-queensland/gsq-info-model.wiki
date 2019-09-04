@@ -108,18 +108,44 @@ For example, in the diagram below, the car has exactly one driver and has one or
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/cardinality.svg"><br>
 Figure 4: Cardinality</p>
 
-## Shapes used in a class diagram
-The shapes and shading that we use in our class diagram model are:  
-* owl:Class - This is a generic class that has been defined outside of GSQ, e.g. national, international   
-* GSQ Class - this is a GSQ defined class, something specific to GSQ   
-* skos:Concept - a term from a vocabulary used to further classify objects in the class
+## Shapes and shades in diagrams
+The shapes and shading that we use in our profile modelling diagrams are:  
 
 <p align="center">
 <img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/diagram-shapes.svg"><br>
 Figure 5: Diagram shapes</p>
 
+* `owl:Class` - This is a generic class that has been defined outside of GSQ, e.g. in a national or international model
+* GSQ Class - this is a GSQ-defined class, something specific to GSQ. We usually define specialised versions of generic things (subclasses)   
+* `skos:Concept` - a term from a vocabulary used for categorisation (see the definition above)
+* `dct:Agent` - specifically shaped diagram elements represent particularly interesting types of class. Here the 'house' symbol is a dct:Agent - a Dublin Core Agent - and any other 'house' shaped elements would represent specialised forms of dct:Agent.
+* Literal - a simple data element like a string (text), a number, date etc.
+
+NOTE: all these xxx:Xxxx style names, like dct:Agent, indicate some particular well-known OWL model that gives us a particular definition. A [dct:Agent class is defined in the Dublin Core Terms model](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#terms-Agent) to be:
+
+> A resource that acts or has the power to act.
+
+So this includes people, organisations, systems etc. Things that have agency, whether free or directed.
+
+
 ## What is SKOS
-[SKOS Core Guide](https://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20051102)
+SKOS is a formal data model - Simple Knowledge Organization System - "for expressing the basic structure and content of concept schemes such as thesauri, classification schemes, subject heading lists, taxonomies, 'folksonomies', other types of controlled vocabulary" - [SKOS Core Guide](https://www.w3.org/TR/swbp-skos-core-guide/).
+
+At GSQ, we use SKOS to characterise various scientific and management controlled lists of terms. Examples:
+
+* [CGI Contact Type](https://vocabs.gsq.digital/vocabulary/rva-52](https://vocabs.gsq.digital/vocabulary/rva-52)     
+  * used by GSQ for categorising rock contact types - a geological sciences concepts
+* [Data Access Rights](https://vocabs.gsq.digital/vocabulary/data-access)
+  * used for listing all the types of access to data that our catalogues provide - a management set of concepts
+
+The full list of GSQs SKOS vocabularies is: https://vocabs.gsq.digital/vocabulary/
+
+Note that this includes vocabularies that are made by GSQ and those made by others (e.g. intenrational geoscience organisations) that GSQ uses.
+
+### SKOS term use in ontologies
+Often we want to indicate categorisation properties for things but without declaring more classes. E.g., we might have a class of things called `Sample` but we don't want a sub class of it for `Rock Sample`, `Mud Sample`, `Gravel Sample` etc. as there are just too many types. So we have a single class, `Sample` and indicate a property like *material type* with a value from a vocabulary such as `sand`, `gravel` etc.
+
+We don't have to do this and it may be important to have `Sample` and `Rock Sample` etc as subclasses - this is a modelling choice based on how we think we will be using the modelled information.
 
 ## References
 <a href="ref-1"></a>[1] Atkinson, Coyle, Isaac & Car (2019) *Profile Guidance*. W3C Editor's Draft. <https://w3c.github.io/dxwg/profiles/>  

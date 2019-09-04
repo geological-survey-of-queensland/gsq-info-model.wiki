@@ -22,7 +22,7 @@ The dataset profile has the following objectives:
 ## Formal data modelling
 The dataset profiles we use are all formal data models. *formal* here means they are characterised using precisely defined terms and this is needed for machine readability.
 
-An *ontology* is a type of formal data model used to describe data in a particular domain using particular modelling techniques such as object classes and defined relationship. All ontology work stems from the philosophy of the same name which is all about classifying things. See Plato's [Theory of Forms](https://en.wikipedia.org/wiki/Theory_of_forms) for the long background to this.
+An *ontology* is a type of formal data model used to describe data in a particular domain using particular modelling techniques such as object classes and defined relationship. All ontology work stems from the philosophy of the same name which is all about classifying things. See [Aristotle's Classification of living things](https://en.wikipedia.org/wiki/Aristotle#Classification_of_living_things), the method for which we extend to classifying all things.
 
 All of GSQ's ontologies use the modern, mathematical set theory-based, [Web Ontology Language known as OWL](https://www.w3.org/OWL/) for modelling.
 
@@ -32,6 +32,8 @@ In the domain of "animals" you might define a type of thing (a *class*) called `
 So, ontologies are a classification system that contain types of things and expected properties for them.
 
 ## Classes & Properties
+We use the term _class_ within the words _classification_ or _classify_ as these actions are all about putting things in classes.
+
 A class is a collection of things characterised by common properties. To establish a class we can ask: what are the features that distinguish a set of individuals (members of the class) from other individuals (non-members).
 
 For example, what defines the class of mammals? The [Merriam-Webster dictionary says](https://www.merriam-webster.com/dictionary/mammal):
@@ -40,9 +42,11 @@ For example, what defines the class of mammals? The [Merriam-Webster dictionary 
 
 So, using this definition, my goldfish Nemo is not a mammal, but my dog Fido is and I am.
 
-We use the term _class_ within the words _classification_ or _classify_ as these actions are all about putting things in classes
+Some properties are critical (necessary) for things to have in order to be considered part of a particular class, like young nourishment by mammary gland milk for "mammals", others are peripheral and not class-specific, e.g. both mammal and non-mammal animals might have a weight of between 2 and 5kg, perhaps a dog and a turtle.
 
 ### Classification vs Categorisation
+In general English, we don't have a hard destinction between the words *classification* & *categorisation*. 
+
 * Categorisation is the process in which ideas and objects are recognised, differentiated and understood.  
 * Classification is the operation of distributing objects into classes or groups. It is related to categorisation.
 

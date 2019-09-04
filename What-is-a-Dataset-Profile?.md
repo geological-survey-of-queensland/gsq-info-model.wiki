@@ -1,36 +1,46 @@
-In GSQ, we use **dataset profiles**, specialised data models about datasets' metadata, to create common understanding about types of *datasets*.
+In GSQ, we use **dataset profiles** -- specialised data models about datasets' metadata -- to create common understanding about types of *datasets*.
 
 Out dataset profiles consists of:
 1. Model diagrams  
   -- to show parts of the profile graphically
 2. Textual descriptions and guidance information  
   -- to formally define the model and describe how to use it
-3. Associated vocabularies and other information objects  
+3. Machine-readable specifications
+  -- to allow for the validation of dataset metadata instances against the profile
+4. Associated vocabularies and other information objects  
   -- list terms used within profiles and so on
 
-All GSQ *dataset profiles* are based on the generic [DCAT dataset's metadata standard](https://www.w3.org/TR/vocab-dcat-2/).
+All GSQ *dataset profiles* are based on the generic [DCAT dataset's metadata standard](https://www.w3.org/TR/vocab-dcat-2/) in the way they characterise a dataset in general.
 
 ## Objectives
 The dataset profile has the following objectives:
-1. Create a shared understanding of a thing in both diagrammatic and written forms.
-2. Form the basis of an ontology, expressing subject > predicate > object triples.
-2. Identify the controlled vocabularies required to describe the thing.
-3. Serve as the key input for more detailed design, e.g. implementation design for a database.
+1. Create a shared understanding of a thing in both human- and machine-readable forms.
+2. Manage the controlled vocabularies required to describe the thing.
+3. Serve as the key input for more systems design
+  -- e.g. implementation of data according to the profile in a database/catalogue.
 
-## What is an ontology?
-An ontology is a formal way to describe data in a domain (formal data model).
+## Formal data modelling
+The dataset profiles we use are all formal data models. *formal* here means they are characterised using precisely defined terms and this is needed for machine readability.
 
-For example, in the domain of "animals" you might define a type of thing called `Animal` and more specific types of `Animal` such as `Cats` and `Dogs`. You might go further and define the types of dogs and properties of them, e.g. number of legs.
+An *ontology* is a type of formal data model used to describe data in a particular domain using particular modelling techniques such as object classes and defined relationship. All ontology work stems from the philosophy of the same name which is all about classifying things. See Plato's [Theory of Forms](https://en.wikipedia.org/wiki/Theory_of_forms) for the long background to this.
+
+All of GSQ's ontologies use the modern, mathematical set theory-based, [Web Ontology Language known as OWL](https://www.w3.org/OWL/) for modelling.
+
+### Ontology Example
+In the domain of "animals" you might define a type of thing (a *class*) called `Animal` and more specific types of `Animal` such as `Cats` and `Dogs` (*subclasses*). You might go further and define specific types of dogs (further *subclasses*) and the properties of them, e.g. fur length.
 
 So, ontologies are a classification system that contain types of things and expected properties for them.
 
-## What on earth is a class?
-A class is a collection of things characterised by common properties. Put another way: what are the features that distinguish the class' members from nonmembers.
+## Classes & Properties
+A class is a collection of things characterised by common properties. To establish a class we can ask: what are the features that distinguish a set of individuals (members of the class) from other individuals (non-members).
 
-For example, what defines the class of mammals? A biologist would say "They have hair and mammary glands."
-My goldfish Nemo is not a mammal, but my dog Fido is.
+For example, what defines the class of mammals? The [Merriam-Webster dictionary says](https://www.merriam-webster.com/dictionary/mammal):
 
-You use the term _class_ when you use the words _classification_ or _classify_.
+> warm-blooded higher vertebrates (such as placentals, marsupials, or monotremes) that nourish their young with milk secreted by mammary glands, have the skin usually more or less covered with hair
+
+So, using this definition, my goldfish Nemo is not a mammal, but my dog Fido is and I am.
+
+We use the term _class_ within the words _classification_ or _classify_ as these actions are all about putting things in classes
 
 ### Classification vs Categorisation
 * Categorisation is the process in which ideas and objects are recognised, differentiated and understood.  

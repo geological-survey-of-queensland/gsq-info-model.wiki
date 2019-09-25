@@ -1,7 +1,7 @@
 Welcome to the Dataset Profile wiki!
 
 ## Getting started?
-Read [What is a Dataset Profile](https://github.com/geological-survey-of-queensland/gsq-info-model/wiki/What-is-a-Dataset-Profile%3F)
+Read [What is a Dataset Profile](https://github.com/geological-survey-of-queensland/gsq-info-model/wiki/Formal-Modelling)
 
 Read [How to create a Dataset Profile](https://github.com/geological-survey-of-queensland/gsq-info-model/wiki/How-to-create-a-dataset-profile)
 

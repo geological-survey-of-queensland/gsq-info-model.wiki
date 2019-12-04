@@ -1,4 +1,12 @@
-Welcome to the Info Model wiki!
+## Making Data Findable, Accessible, Interoperable, Reusable (FAIR)
+<p align="center">
+<img src="https://github.com/geological-survey-of-queensland/gsq-info-model/blob/master/wiki-photos/FAIR-Data-image-map-graphic-v2-721px.png" width="721px"><br>
+Figure 1: FAIR Data Principles</p>
+
+* Findable: Data and supplementary materials have sufficiently rich metadata and a unique and persistent identifier
+* Accessible: Metadata and data are understandable to humans and machines. Data is deposited in a trusted repository.
+* Interoperable: Metadata use a formal, accessible, shared, and broadly applicable language for knowledge representation.
+* Reusable: Data and collections have a clear usage licenses and provide accurate information on provenance.
 
 ## Why do we need Information Models?
 
